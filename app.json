@@ -45,6 +45,23 @@
     "scheme": "disciplethem",
     "experiments": {
       "typedRoutes": false
+    },
+    "owner": "disciplethem",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "e9dbcf9c-176c-4670-a734-58697896e4e2"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/e9dbcf9c-176c-4670-a734-58697896e4e2"
     }
   }
 }
